@@ -1,0 +1,29 @@
+body{
+    background-image: url("https://media1.tenor.com/m/cIkUhEGg8M0AAAAd/persona-3-reload-persona-3.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+ul{
+    background-color: rgb(21, 83, 216);
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    font-size: 50px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color: crimson;
+}
+
+button{
+    color: rgb(252, 252, 252);
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
